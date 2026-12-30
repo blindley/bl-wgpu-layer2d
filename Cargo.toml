@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.87"
 description = "Layered 2D game map rendering with wgpu"
+license = "MIT or Apache-2.0"
 
 [dependencies]
 bytemuck = { version = "1", features = ["derive"] }
