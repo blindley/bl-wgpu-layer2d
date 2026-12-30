@@ -1,0 +1,15 @@
+[package]
+name = "bl-wgpu-layer2d"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+description = "Layered 2D game map rendering with wgpu"
+
+[dependencies]
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.34"
+wgpu = "30"
+
+[dev-dependencies]
+pollster = "0.4"
+winit = "0.30"
